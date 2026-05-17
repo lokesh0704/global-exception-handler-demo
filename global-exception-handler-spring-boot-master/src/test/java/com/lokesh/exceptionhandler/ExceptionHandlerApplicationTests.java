@@ -1,4 +1,4 @@
-package com.suraj.exceptionhandler;
+package com.lokesh.exceptionhandler;
 
 import org.junit.Test;
 import org.junit.runner.RunWith;
